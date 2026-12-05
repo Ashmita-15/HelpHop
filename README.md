@@ -1,4 +1,5 @@
-# VolunteerConnect
+# HelpHop
+
 
 A volunteer opportunity board where local organizations post volunteer gigs and
 volunteers discover and sign up for them.
